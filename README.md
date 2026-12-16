@@ -52,6 +52,6 @@ This independent project extends my baseline quantitative optimization work from
 
 Jacek Inglant  
 University of Connecticut | Economics & Analytics  
-ECON 5322 – Fall 2026
+ECON 5322 - Fall 2026
 
 Developed for academic and educational purposes.
