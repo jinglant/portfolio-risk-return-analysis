@@ -6,7 +6,7 @@
 
 An independent research project examining the historical relationship between equity volatility, average returns, and portfolio concentration across nine U.S. equities.
 
-Developed as an individual final project for ECON 5322 – Open Source Programming at the University of Connecticut.
+Developed as an individual final project for ECON 5322 - Open Source Programming at the University of Connecticut.
 
 ## Dataset
 
